@@ -1,0 +1,12 @@
+# Local only
+CLAUDE.md
+.claude/
+
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.xcresult
+
+# macOS
+.DS_Store
